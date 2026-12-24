@@ -9,16 +9,13 @@
 <meta name="html2fa:hint" content="">
 <title>HTML2FA · 一个 HTML，就是一个两步验证码</title>
 <meta name="description" content="HTML2FA —— 单文件 TOTP 两步验证码器。可配置位数/周期/算法，支持 otpauth 导入导出，并能加密导出一个自带口令的 HTML 副本。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Martian+Mono:wght@400;600;700&display=swap">
 <style>
 /* ============ TOKENS ============ */
 @font-face{font-family:'TW Mono';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}
 @font-face{font-family:'TW Mono';font-style:normal;font-weight:700;font-display:swap;src:url(data:font/woff2;base64,d09GMgABAAAAAAsAABAAAAAAFKQAAAqiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhyDJgZgP1NUQVRAAIEUEQgKmRiULAtyAAE2AiQDcgQgBYRMByAMBxusEFFUk35IppGycP5+Ph9t2p9lIWRmIzVqad7GlIgpNTTUIWq19PXgzkldBMiJ+/5A5/7dXeJYXh8zfluTotbCMj9o/bVfq7ezuEXRSuieIqEd7y+y9/5itphpaESGSPcmLtMJWVMlEkrAt+UkVCaiLARqKcv0xbUuCAABfU4yVN4IAuxQDFD4QUtSVFKlhRK8ZYIk0QFxi8QUcI29W6b3tMEbp/zVOMjAW6a39CDW2tbeivC6rukWiG29rV0YVYIEOEpYfUchkEMgcSSQxOFXfI4MhC/IKIYC08xJ4C6sORx6iCSkQAFAgSXowhRUIBaDIQMHFX4GQQLITgKsnpQkyIC7e6jChTsgMNMEksVrNJ4bo+ct2UVKaDhViqEl06HEQ8gCh53oMQIAM9AjE5AchhSl31kLUhbxE4OlQT5EOQahIpUTDIGfkfnhULZhF1zRAwJ6+s7Ncxe4C5ADnIMzKrVy541MQQJpKOEYPDnxXfgt4F5IaMZ8T5qxmmJsgYjTsi+lNIAvwN8Jrn5VKUaZmKLIkgmPqHEfQDC4WdaeBkKAWfUNPYRRmi/4t5pPlNwF1uUcEWB97xQ4tCTYWfOwXdwPvpBBgIgYpCMDlajGRFjRgGa0ohunv0FAfBN3dF8opbekP6VT0knpiLRF2iitl9ZJK6V5X1yf5rUJiCTBR9M00qFJMpLVJfNLAPxQgleM8F1BWIJbsXfe7WZsGThp3odJb3468AhH74XwvIxXDI4eJqgUfHiEIPCCn5rJQ1S+SsFfUPmqBJVwx2hUtFWAStj9KEHgmYePos1LLkyWe/UxBfWqMTOjST0yMzEzU1CZmRppDTVxho0u1v+c2C+l6N1uYh8YYP0ul45uc1OHE7aLyTqXCzankzrcbv10x2izGCZjCkroAaehf4DYibVdzINx7LB7Hjgqu6dy1Wq8ayqmMrCq7ViuTsO0e4Wi2TdsD7Q3bHzI+u8T+7kGgfX0dNMj6rgD29kxpOzRaNic+kZcTl8Pax/P4E2YPERLDAbL+QFif0YdTpEOhLcMbE6tFl7wbm9bTbbVxfrvH6bEUfJEerS+Whnuuvo4BgpKBGI2gslYnw+EXLD993GFk1KM0ePj9Y/do44HflS0hgYz00asXk3Kr7Edfdgnj55wZFYDbSYC8akPYri95rD3sByxD1SSe26TzcUsRV+L6hmpIXLFCouEAVO5AvWo9QSjaK2RymFz6tE1VSf6hNn2sv79fejwesGh6VqAwg+mN0BrJkym0xID4ximGnbvJz58hGbUtlrtKC8Is2xXJNKtLQtwELsHy0WuwnYgGDsP9mHonRKD0Z8RJy/QqPjVuwtTijBfubPMsWMorW/3fGoD0w7rX81OPrwqWKLeVs1yjj2zjNQ8hhKv5istJOzVB1N2JBg7j5Y5LbEfDyO7rum8un1sn6SZ+KBYTBA9gz5+8+P4rS3zoTgu7hH31L9v/23jyR9XfvwG0sRPslcNzlr1rrh0Ik0fnLlwe9bCwTR9Ij59+25eVGLKs2hxr87i3ejbOa9WU9xhyzYabVmlXfz4TdeLklPS8xJixH21M7ybfDvmWasLO+dnGQzzU8ua+AqM8qlo1WQusVgzl7RqKmLKQweHBG0bty0jZFB5GLc4v3SKTlc6OT+vdMruh4Np3LaAkITSMHW2Lj2mpfrVbVMKEgsSkxILCqbA/WHED1nHvkr8PMFv3LZxiK1bn2f+3z+pIDYqoZDLa1+QF+2fUqBOSPlheuL1CTMjaoikmoiZ42dG1JCINREzJ8CnfReXcAXKCLLFle1d7uvKT3eOqu09aGyDe+30Fb8kYkckSe7K9q7wdeWla5R5TfyUPiOrPMvAgZs9//L58/Mvz1ZLzJppMw8aNsw8yKb+YV0HFynXL1JCZHfKgJ0LhAsuhP57P3fLDCdkvaFuPc3UMiQzpSJ93J4FblnWPv00GVl91fq21PTsgfniXTU45wIS9L1iNFX0UaTlDYozt6Ppc3foeym60XdH8V2i7El54gFs5hNRrCXu3Dws29p7qKYgrY/CWGaMjcsqIqXGlkB3jLK9Y37HqeWnSm+87Ju+BHdhRDi4l1AiZy88upmqXdzdXKmLbU/JNg8eYMkcNmukR58FR3VyEa3oPItxqoDKGHJlLuTjModY7YMy1Ow+fOOugL1rP1I0C9xtzSZtV2KGfdBQ65UYxpuBVNrAPwzGa3UK6sTfkMcE5i5OLW7YAjw4bqp0Ai5XJ1QpIjy94EmbyeQaKM3JHSg1ukzK2DwByaB06cym8kHy3NxBcrVHs07lEpNilHmL6HytVKXSSvlCrVi1EgPxsyhrsJWJXW++KXj+Ag9bk0lnRJ2o0hm9O4FjqySJxjJzu4eYXuUPmlTQdyXKx1KO8ehcljmZVjqPtJJM2kki7iSRdgLxMdNyCcfVTGdrVZWzNTP51DPqI7cp5NsjI44p5MezNM/Xpz5fD9fuN5SEaHsuaRydwJ+qzGqAUwMmxVnycURjEC7L1N/N6siy2bOTjTKtWU8eKApF6iXgl0NdY6cIEgvSMGt/ajsRV4rDCfExSTHE5KDgEgJ5BaM/ZivKTBHYolf0pNy+5XV/L0Q1j7kjqBcU9S860mfyuVhPVv2NJPDTjzE2PDqf7D3taKA+3qYzFKQkJjjsbtp+zvE40ggyaSgxoLqqDRxX2xzUwjEq2rYOh2VJopXNI+4ikXYRiS3/CQB9NdRn1DYn/mYDHxwPQxuDgxpDyRODgifOVMgLtcnJhVp5zIdb3qcedVc4DUlJToOi+8PT3qdg4Fh8M5ncjMc3kclN4PBRabQqlUajUmk0KpVGCwzihIoJgHoCDeAfBfUEOsA/CuoJDIB/FNQTmAD/KKgnsLQ+W5+jz6W8Yg+gwZSc0imDMimLsimHcglPUkEQA4dAGjIA7WGEQd/hfAf1AJkyPosQIPr7H4gDWPH/G0pAtsF1ADQYWQM7ej69kW2w8f83NHDuJQBoCLIGtv3/huIVrjVpgV8GxC7xO2XtFUgVSsCYcB1pQYMxCuxIuLcu3ohUoYHAl4BLCEaBbRwPuNakBX4ZELvEaspcD/5/Re6gTfAACU40gcaQ6vMcMBESOglZRiziRuw9N4xaY/rrDFR+9cKwF3kJ3H7+fqpe8P6TIQ3/r/77gXm4JcXnkWj3iUXWs0bf/b/6txTziEo/NhB0D/BQjGakIR9hMGE21DAjCCYUIQPByEEKypGBFOzBAM7gKHbgFA7iOQ7i4G068OGCRkL9s0uDBh7QQM6GxeepAlYdYnjPnv0BQj0IRuBnDw5KfO0hQwpOePAIxDIPOUZhtocCIozu3khBoI7UI1SQQkB7DIYoy44jQhd27xq0owutmI4WGNAIK3rQAANqNa/PYbL3HvSgA93IgBpqdMOCLjSiAz25dSy6ZQtiy1i7HmqMRQmqUI3p6EJPnjIdbcle2tGGdsSgAO1ogRV61AL4gbG2iHjEIm7Rg1eU2DMUu9DeWiY0GAsNipFZW9iuT2XzQpAdmBMWC7pURALiVrVFaNGAWmKfmKWMQ1evtAm1sPjJfPQKB5KM3w0R4SLKejSic/diBmJhQTtaodY4U8zhrbWUd0ON1h5GdG5CBrHShv+/ly5ZzTNEeuUIvxAAAAA=) format('woff2')}
 :root{
-  --f-ui:"Bricolage Grotesque","Optima","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
-  --f-num:"TW Mono","Martian Mono",ui-monospace,"SFMono-Regular","JetBrains Mono",Menlo,"DejaVu Sans Mono",monospace;
+  --f-ui:"Optima","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-num:"TW Mono",ui-monospace,"SFMono-Regular","JetBrains Mono",Menlo,"DejaVu Sans Mono",monospace;
 
   --r-xs:6px; --r-sm:10px; --r-md:16px; --r-lg:22px; --r-xl:30px;
   --sp:clamp(14px,2.2vw,22px);
@@ -575,7 +572,7 @@ body.islocked .topbar,body.islocked .stage,body.islocked .footbar,body.islocked 
       <svg viewBox="0 0 48 48"><rect x="10" y="21" width="28" height="19" rx="5"/><path d="M17 21v-5a7 7 0 0 1 14 0v5"/><circle cx="24" cy="30" r="2.4"/><path d="M24 32.4V35"/></svg>
     </div>
     <h2>这是一份已加密的 HTML2FA 副本</h2>
-    <p class="locksub">口令以 AES-256-CTR 密封在这一个文件里，密钥由你的密码经 PBKDF2-SHA256 派生。密码不存储、不上传，也无法找回。</p>
+    <p class="locksub">口令以 AES-256-GCM 密封在这一个文件里，密钥由你的密码经 PBKDF2-SHA256 派生。密码不存储、不上传，也无法找回。</p>
     <div class="pw">
       <input type="password" id="lockPw" autocomplete="off" spellcheck="false" placeholder="输入解锁密码，回车确认">
       <button class="icon" id="lockEye" type="button" title="显示密码"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
@@ -673,6 +670,8 @@ body.islocked .topbar,body.islocked .stage,body.islocked .footbar,body.islocked 
 
   <div class="group">
     <span class="gt">数据</span>
+    <div class="set"><div><label>保存到此浏览器</label><small>关闭后只保存在当前标签页内存；启用后种子以明文写入 localStorage</small></div>
+      <button class="sw" id="setPersist" role="switch" aria-checked="false" aria-label="保存到此浏览器"></button></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <button class="btn solid" id="btnVault">导出加密副本</button>
       <button class="btn" id="btnIO">导入 / 导出</button>
@@ -695,7 +694,7 @@ body.islocked .topbar,body.islocked .stage,body.islocked .footbar,body.islocked 
     </div>
   </div>
 
-  <p class="hint" style="margin:0">HTML2FA 不做任何网络请求：SHA1 / SHA256 / SHA512、Base32、AES-256-CTR 与 PBKDF2 全部在本页内实现。种子等于密码，别把带种子的导出文件发到群里。</p>
+  <p class="hint" style="margin:0">应用不会请求第三方资源；导出加密副本时，网页托管环境可能读取当前页面源码。种子等于密码，别把带种子的导出文件发到群里。</p>
 </aside>
 
 <!-- 口令编辑器 -->
@@ -754,7 +753,7 @@ body.islocked .topbar,body.islocked .stage,body.islocked .footbar,body.islocked 
   <div class="group">
     <span class="gt">密文解锁</span>
     <div class="field"><label for="vin">粘贴 HTML2FA 密文</label>
-      <textarea id="vin" spellcheck="false" placeholder="以 H2F1 容器封装的 Base64 密文（导副本时「只复制密文」得到的那串）"></textarea></div>
+      <textarea id="vin" spellcheck="false" placeholder="H2F1 / H2F2 Base64 密文（导副本时「只复制密文」得到的那串）"></textarea></div>
     <div class="two">
       <div class="field"><label for="vpw">解锁密码</label><input type="password" id="vpw" autocomplete="off" spellcheck="false"></div>
       <div class="field"><label>&nbsp;</label><button class="btn solid" id="vgo">解密并导入</button></div>
@@ -839,9 +838,9 @@ body.islocked .topbar,body.islocked .stage,body.islocked .footbar,body.islocked 
   </div>
   <div class="group">
     <span class="gt">本页的实际边界</span>
-    <p class="hint">算法：TOTP 按 RFC 6238（HMAC-SHA1/256/512），Base32 按 RFC 4648；加密副本用 PBKDF2-SHA256 派生密钥 + AES-256-CTR 加密 + HMAC-SHA256 先加密后认证，全部为纯 JS 实现，已对照 FIPS-197 / SP800-38A / RFC-6238 与 Python 参考实现验证。<br>
-       网络：不发任何请求（除可选的网络字体；字体缺失时自动退回系统字体）。<br>
-       存储：普通模式下存 <code class="mono">html2fa.v1</code>；加密副本模式下<strong>不写任何存储</strong>，明文只在内存。</p>
+    <p class="hint">算法：TOTP 按 RFC 6238（HMAC-SHA1/256/512），Base32 按 RFC 4648；新加密副本使用 Web Crypto PBKDF2-SHA256 + AES-256-GCM，旧副本仍可解锁迁移。<br>
+       网络：应用不加载远端资源或主动发出网络请求；导出副本使用启动时捕获的源码。<br>
+       存储：默认仅在内存；选择本机保存后，口令以明文存入 <code class="mono">html2fa.v1</code>。加密副本模式下<strong>不写任何存储</strong>。</p>
   </div>
   <div class="group">
     <span class="gt">建议的最小防护</span>
@@ -1117,97 +1116,11 @@ function groupCode(code,mode){
   return [code];
 }
 
-/* ================= HTML2FA 加密副本：纯 JS，无安全上下文要求 =================
-   KDF  PBKDF2-HMAC-SHA256（迭代次数写入头部，导出时自适应校准）
-   加密 AES-256-CTR（只需正向分组，加解密同函数）
-   认证 HMAC-SHA256 先加密后认证（encrypt-then-MAC），常量时间比较
-   容器 H2F1 | ver | kdf | cipher | iters(4) | salt(16) | iv(16) | ct | tag(32)
-   ========================================================================== */
-var SB=(function(){
-  var exp=new Uint8Array(256),log=new Uint8Array(256),x=1;
-  for(var i=0;i<255;i++){exp[i]=x;log[x]=i;x^=((x<<1)&255)^((x&0x80)?0x1b:0);}
-  var sb=new Uint8Array(256);
-  for(var i=0;i<256;i++){
-    var s=(i===0)?0:exp[(255-log[i])%255],v=s;
-    v^=((s<<1)|(s>>>7))&255; v^=((s<<2)|(s>>>6))&255; v^=((s<<3)|(s>>>5))&255; v^=((s<<4)|(s>>>4))&255;
-    sb[i]=(v^0x63)&255;
-  }
-  return sb;
-})();
-var RCON=(function(){var r=new Uint8Array(15),x=1;
-  for(var i=1;i<15;i++){r[i]=x;x=((x<<1)&255)^((x&0x80)?0x1b:0);}return r;})();
-function xt(a){return ((a<<1)^((a&0x80)?0x1b:0))&255;}
-function aesSched(key){
-  var Nk=key.length/4,Nr=Nk+6,total=4*(Nr+1);
-  if(Nk!==4&&Nk!==6&&Nk!==8) throw new Error('bad AES key length');
-  var w=new Uint32Array(total),i;
-  for(i=0;i<Nk;i++) w[i]=((key[4*i]<<24)|(key[4*i+1]<<16)|(key[4*i+2]<<8)|key[4*i+3])>>>0;
-  for(i=Nk;i<total;i++){
-    var t=w[i-1];
-    if(i%Nk===0){
-      t=((t<<8)|(t>>>24))>>>0;
-      t=((SB[(t>>>24)&255]<<24)|(SB[(t>>>16)&255]<<16)|(SB[(t>>>8)&255]<<8)|SB[t&255])>>>0;
-      t=(t^(RCON[i/Nk]<<24))>>>0;
-    } else if(Nk===8&&i%Nk===4){
-      t=((SB[(t>>>24)&255]<<24)|(SB[(t>>>16)&255]<<16)|(SB[(t>>>8)&255]<<8)|SB[t&255])>>>0;
-    }
-    w[i]=(w[i-Nk]^t)>>>0;
-  }
-  return {w:w,Nr:Nr};
-}
-function aesBlk(ks,inp,off,out){
-  var s=new Uint8Array(16),S=ks.w,Nr=ks.Nr,r,c,t;
-  for(c=0;c<4;c++)for(r=0;r<4;r++){var i4=4*c+r;s[i4]=inp[off+i4]^((S[c]>>>(24-8*r))&255);}
-  for(var round=1;round<=Nr;round++){
-    for(var j=0;j<16;j++) s[j]=SB[s[j]];
-    var t0=s[1];s[1]=s[5];s[5]=s[9];s[9]=s[13];s[13]=t0;
-    t0=s[2];s[2]=s[10];s[10]=t0;t0=s[6];s[6]=s[14];s[14]=t0;
-    t0=s[15];s[15]=s[11];s[11]=s[7];s[7]=s[3];s[3]=t0;
-    if(round!==Nr){
-      for(c=0;c<4;c++){
-        var a0=s[4*c],a1=s[4*c+1],a2=s[4*c+2],a3=s[4*c+3];
-        var e=a0^a1^a2^a3;
-        s[4*c]  =(a0^e^xt(a0^a1))&255;
-        s[4*c+1]=(a1^e^xt(a1^a2))&255;
-        s[4*c+2]=(a2^e^xt(a2^a3))&255;
-        s[4*c+3]=(a3^e^xt(a3^a0))&255;
-      }
-    }
-    for(c=0;c<4;c++){
-      var k=S[round*4+c];
-      s[4*c]  ^= (k>>>24)&255; s[4*c+1]^= (k>>>16)&255;
-      s[4*c+2]^= (k>>>8)&255;  s[4*c+3]^= k&255;
-    }
-  }
-  out.set(s);
-}
-function aesCtr(ks,iv,data){
-  var out=new Uint8Array(data.length),ctr=new Uint8Array(16),ksb=new Uint8Array(16);
-  ctr.set(iv);
-  for(var p=0;p<data.length;p+=16){
-    aesBlk(ks,ctr,0,ksb);
-    var n=Math.min(16,data.length-p);
-    for(var j=0;j<n;j++) out[p+j]=data[p+j]^ksb[j];
-    for(var q=15;q>=0;q--){ctr[q]=(ctr[q]+1)&255;if(ctr[q])break;}
-  }
-  return out;
-}
-function pbkdf2Sha256(pass,salt,iters,dkLen){
-  var blocks=Math.ceil(dkLen/32),out=new Uint8Array(blocks*32),buf=new Uint8Array(salt.length+4);
-  buf.set(salt);
-  for(var i=1;i<=blocks;i++){
-    buf[salt.length]=(i>>>24)&255;buf[salt.length+1]=(i>>>16)&255;
-    buf[salt.length+2]=(i>>>8)&255;buf[salt.length+3]=i&255;
-    var u=h256(pass,buf),t=new Uint8Array(u);
-    for(var j=1;j<iters;j++){ u=h256(pass,u); for(var k=0;k<32;k++) t[k]^=u[k]; }
-    out.set(t,(i-1)*32);
-  }
-  return out.subarray(0,dkLen);
-}
+/* ================= HTML2FA encrypted vaults ================= */
 function randBytes(n){
   var u=new Uint8Array(n);
-  if(typeof crypto!=='undefined'&&crypto.getRandomValues) crypto.getRandomValues(u);
-  else for(var i=0;i<n;i++) u[i]=(Math.random()*256)|0;
+  if(typeof crypto==='undefined'||!crypto.getRandomValues) throw new Error('此环境没有安全随机数生成器，不能生成种子或加密副本');
+  crypto.getRandomValues(u);
   return u;
 }
 function toB64(u){
@@ -1221,60 +1134,67 @@ function fromB64(t){
     for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u;}
   return new Uint8Array(Buffer.from(t,'base64'));
 }
-function h256(k,m){return hmac('SHA256',k,m)}
 function cat(a,b){var o=new Uint8Array(a.length+b.length);o.set(a);o.set(b,a.length);return o;}
 var VMAGIC=[0x48,0x32,0x46,0x31];
-function randBytes(n){
-  var u=new Uint8Array(n);
-  if(typeof crypto!=='undefined'&&crypto.getRandomValues) crypto.getRandomValues(u);
-  else for(var i=0;i<n;i++) u[i]=(Math.random()*256)|0;
-  return u;
+var VMAGIC2=[0x48,0x32,0x46,0x32],MAX_VAULT_TEXT=4*1024*1024,MAX_VAULT_ITERS=2000000;
+function vaultSubtle(){
+  if(typeof crypto==='undefined'||!crypto.subtle||!crypto.getRandomValues)
+    throw new Error('当前浏览器不支持安全的 Web Crypto；请使用支持的浏览器/安全上下文');
+  return crypto.subtle;
 }
-function toB64(u){
-  var s='',CH=4096;
-  for(var i=0;i<u.length;i+=CH) s+=String.fromCharCode.apply(null,u.subarray(i,Math.min(i+CH,u.length)));
-  return (typeof btoa==='function')?btoa(s):Buffer.from(u).toString('base64');
+async function deriveVaultBits(pw,salt,iters,length){
+  var subtle=vaultSubtle(),base=await subtle.importKey('raw',TE(pw),'PBKDF2',false,['deriveBits']);
+  return new Uint8Array(await subtle.deriveBits(
+    {name:'PBKDF2',salt:salt,iterations:iters,hash:'SHA-256'},base,length*8));
 }
-function fromB64(t){
-  t=String(t).replace(/\s+/g,'');
-  if(typeof atob==='function'){var bin=atob(t),u=new Uint8Array(bin.length);
-    for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u;}
-  return new Uint8Array(Buffer.from(t,'base64'));
-}
-function vaultEncrypt(text,pw,iters){
-  var salt=randBytes(16),iv=randBytes(16);
-  var dk=pbkdf2Sha256(TE(pw),salt,iters,64);
-  var head=new Uint8Array(43);
-  head.set(VMAGIC,0);head[4]=1;head[5]=1;head[6]=1;
+async function vaultEncrypt(text,pw,iters){
+  if(iters<20000||iters>MAX_VAULT_ITERS) throw new Error('密钥派生参数超出允许范围');
+  var subtle=vaultSubtle(),salt=randBytes(16),iv=randBytes(12),head=new Uint8Array(39);
+  head.set(VMAGIC2,0);head[4]=2;head[5]=1;head[6]=2;
   head[7]=(iters>>>24)&255;head[8]=(iters>>>16)&255;head[9]=(iters>>>8)&255;head[10]=iters&255;
   head.set(salt,11);head.set(iv,27);
-  var pt=TE(text);
-  var ct=aesCtr(aesSched(dk.subarray(0,32)),iv,pt);
-  var body=cat(head,ct);
-  return toB64(cat(body,h256(dk.subarray(32,64),body)));
+  var keyBytes=await deriveVaultBits(pw,salt,iters,32);
+  var key=await subtle.importKey('raw',keyBytes,{name:'AES-GCM'},false,['encrypt']);
+  var encrypted=await subtle.encrypt({name:'AES-GCM',iv:iv,additionalData:head,tagLength:128},key,TE(text));
+  return toB64(cat(head,new Uint8Array(encrypted)));
 }
-function vaultDecrypt(blob,pw){
-  var raw=fromB64(String(blob).replace(/^HTML2FA[-: ]*/i,''));
-  if(raw.length<75) throw new Error('这段内容不像 HTML2FA 加密副本');
-  for(var i=0;i<4;i++) if(raw[i]!==VMAGIC[i]) throw new Error('不是 HTML2FA 加密副本');
+async function vaultDecrypt(blob,pw){
+  var encoded=String(blob).replace(/^HTML2FA[-: ]*/i,'').trim();
+  if(encoded.length>MAX_VAULT_TEXT) throw new Error('加密副本超过允许大小');
+  var raw=fromB64(encoded),subtle=vaultSubtle(),isV1=raw.length>=4;
+  for(var i=0;i<4&&isV1;i++) if(raw[i]!==VMAGIC[i]) isV1=false;
+  if(isV1){
+    if(raw.length<75||raw[4]!==1||raw[5]!==1||raw[6]!==1) throw new Error('H2F1 头部异常');
+    var oldIters=((raw[7]<<24)|(raw[8]<<16)|(raw[9]<<8)|raw[10])>>>0;
+    if(oldIters<1000||oldIters>MAX_VAULT_ITERS) throw new Error('头部迭代次数异常');
+    var oldSalt=raw.subarray(11,27),oldIv=raw.subarray(27,43);
+    var oldCt=raw.subarray(43,raw.length-32),oldTag=raw.subarray(raw.length-32);
+    var oldKeys=await deriveVaultBits(pw,oldSalt,oldIters,64);
+    var macKey=await subtle.importKey('raw',oldKeys.subarray(32),{name:'HMAC',hash:'SHA-256'},false,['verify']);
+    if(!await subtle.verify('HMAC',macKey,oldTag,raw.subarray(0,raw.length-32)))
+      throw new Error('密码不对，或文件被改动过');
+    var oldAes=await subtle.importKey('raw',oldKeys.subarray(0,32),'AES-CTR',false,['decrypt']);
+    var oldPlain=await subtle.decrypt({name:'AES-CTR',counter:oldIv,length:128},oldAes,oldCt);
+    return TD(new Uint8Array(oldPlain));
+  }
+  if(raw.length<55||raw[0]!==VMAGIC2[0]||raw[1]!==VMAGIC2[1]||raw[2]!==VMAGIC2[2]||raw[3]!==VMAGIC2[3]
+    ||raw[4]!==2||raw[5]!==1||raw[6]!==2) throw new Error('不是受支持的 HTML2FA 加密副本');
   var iters=((raw[7]<<24)|(raw[8]<<16)|(raw[9]<<8)|raw[10])>>>0;
-  if(iters<1000||iters>5000000) throw new Error('头部迭代次数异常');
-  var salt=raw.subarray(11,27),iv=raw.subarray(27,43),ctLen=raw.length-75;
-  var dk,tag,expect,diff=0;
-  dk=pbkdf2Sha256(TE(pw),salt,iters,64);
-  expect=h256(dk.subarray(32,64),raw.subarray(0,43+ctLen));
-  tag=raw.subarray(43+ctLen);
-  for(var k=0;k<32;k++) diff|=expect[k]^tag[k];
-  if(diff!==0) throw new Error('密码不对，或文件被改动过');
-  return TD(aesCtr(aesSched(dk.subarray(0,32)),iv,raw.subarray(43,43+ctLen)));
+  if(iters<1000||iters>MAX_VAULT_ITERS) throw new Error('头部迭代次数异常');
+  var salt=raw.subarray(11,27),iv=raw.subarray(27,39),head=raw.subarray(0,39);
+  var keyBytes=await deriveVaultBits(pw,salt,iters,32);
+  var key=await subtle.importKey('raw',keyBytes,{name:'AES-GCM'},false,['decrypt']);
+  try{
+    var plain=await subtle.decrypt({name:'AES-GCM',iv:iv,additionalData:head,tagLength:128},key,raw.subarray(39));
+    return TD(new Uint8Array(plain));
+  }catch(e){ throw new Error('密码不对，或文件被改动过'); }
 }
-function calibrateIters(targetMs){
+async function calibrateIters(targetMs){
   targetMs=targetMs||600;
-  var probe=4000,t0=(typeof performance!=='undefined'?performance.now():Date.now());
-  pbkdf2Sha256(TE('calibrate-probe'),randBytes(16),probe,32);
-  var t1=(typeof performance!=='undefined'?performance.now():Date.now());
-  var per=t1-t0, iters=per>0?Math.round(probe*targetMs/per):targetMs*40;
-  return Math.max(20000,Math.min(2000000,iters));
+  var probe=4000,salt=randBytes(16),t0=performance.now();
+  await deriveVaultBits('calibrate-probe',salt,probe,32);
+  var elapsed=performance.now()-t0,iters=elapsed>0?Math.round(probe*targetMs/elapsed):targetMs*40;
+  return Math.max(20000,Math.min(MAX_VAULT_ITERS,iters));
 }
 
 /* ---------- 输入解析：otpauth / JSON / 裸种子 ---------- */
@@ -1315,15 +1235,19 @@ function parseAnyInput(text,fb){
   var FD=fb.digits||6,FP=fb.period||30,FA=fb.algo||'SHA1';
   var raw=String(text||'').trim();
   if(!raw) return {items:[],error:'内容为空'};
+  if(raw.length>1024*1024) return {items:[],error:'导入内容超过 1 MB 限制'};
   var items=[];
 
   var lines=raw.split(/\r?\n/).map(function(s){return s.trim();}).filter(Boolean);
   var urls=lines.filter(function(s){return /^otpauth:\/\//i.test(s);});
-  if(urls.length) return {items:urls.map(parseOtpauth).filter(Boolean),error:null};
+  if(urls.length){
+    if(urls.length>500) return {items:[],error:'单次最多导入 500 条口令'};
+    return {items:urls.map(parseOtpauth).filter(Boolean),error:null};
+  }
   var inline=raw.match(/otpauth:\/\/[^\s"']+/gi);
   if(inline&&inline.length){
     var got=inline.map(parseOtpauth).filter(Boolean);
-    if(got.length) return {items:got,error:null};
+    if(got.length) return got.length>500?{items:[],error:'单次最多导入 500 条口令'}:{items:got,error:null};
   }
 
   if(raw.charAt(0)==='{'||raw.charAt(0)==='['){
@@ -1331,6 +1255,7 @@ function parseAnyInput(text,fb){
     try{ obj=JSON.parse(raw); }catch(e){ return {items:[],error:'JSON 解析失败：'+e.message}; }
     var arr=Array.isArray(obj)?obj:(Array.isArray(obj.tokens)?obj.tokens:null);
     if(arr){
+      if(arr.length>500) return {items:[],error:'单次最多导入 500 条口令'};
       for(var i=0;i<arr.length;i++){
         var t=arr[i]||{};
         var sec=b32clean(t.secret||t.seed||t.data||'');
@@ -1352,6 +1277,7 @@ function parseAnyInput(text,fb){
   }
 
   var out=[];
+  if(lines.length>500) return {items:[],error:'单次最多导入 500 条口令'};
   for(var k=0;k<lines.length;k++){
     var clean=b32clean(lines[k]);
     if(clean.length<8) continue;
@@ -1369,7 +1295,7 @@ var DEFAULTS={
   cycle:0,                                 // 单码模式自动轮播秒数，0=关
   offset:0,                                // 全局时钟偏移（秒）
   showDial:true, clickCopy:true, copyToast:true,
-  order:'pin', noticeOff:false, secure:false
+  order:'pin', noticeOff:false, secure:false, persist:false
 };
 var ACCENTS=[
   {id:'ember',name:'炉红',c:'#ff4d2e'},{id:'citrine',name:'柠檬',c:'#d8e04b'},
@@ -1438,7 +1364,7 @@ function rawLoad(){
   try{ return JSON.parse(txt); }catch(e){ return null; }
 }
 function persist(){
-  if(LOCKED) return;            /* 加密副本模式：明文只在内存，绝不落盘 */
+  if(LOCKED||!state.settings.persist) return;
   var blob=JSON.stringify({v:1,saved:Date.now(),settings:state.settings,tokens:state.tokens});
   try{ if(LS) LS.setItem(SCHEMA,blob); else memData=blob; }catch(e){ memData=blob; }
 }
@@ -1446,6 +1372,7 @@ function load(){
   if(LOCKED){ state.settings=Object.assign({},DEFAULTS); state.tokens=[]; return; }
   var d=rawLoad();
   state.settings=Object.assign({},DEFAULTS,(d&&d.settings)||{});
+  if(d&&d.settings&&!Object.prototype.hasOwnProperty.call(d.settings,'persist')) state.settings.persist=true;
   var list=(d&&Array.isArray(d.tokens))?d.tokens:null;
   if(list&&list.length) state.tokens=list.map(normToken); else state.tokens=[];
   state.settings.digits=clampInt(state.settings.digits,3,10,DEFAULTS.digits);
@@ -1514,7 +1441,9 @@ function payloadText(includeSettings){
   return JSON.stringify(o);
 }
 function applyVaultPayload(obj){
-  state.settings=Object.assign({},DEFAULTS,obj.settings||{});
+  if(!obj||!Array.isArray(obj.tokens)||obj.tokens.length>500)
+    throw new Error('加密数据格式异常，或口令数量超过 500 条');
+  state.settings=Object.assign({},DEFAULTS,obj.settings||{},{persist:state.settings.persist});
   state.tokens=(obj.tokens||[]).map(normToken).filter(function(t){return t.secret;});
   state.focusIdx=0;lastFocusCode=null;state.selId=null;
 }
@@ -1547,25 +1476,16 @@ function setMeta(src,name,val){
 function domSource(){
   try{ return '<!DOCTYPE html>\n'+document.documentElement.outerHTML; }catch(e){ return ''; }
 }
-var SRC_LIVE='';
-(function(){
-  var href=(typeof location!=='undefined')?location.href:'';
-  if(!/^https?:/i.test(href)||typeof fetch!=='function') return;
-  try{
-    fetch(href,{cache:'no-store'}).then(function(r){ return r.text(); }).then(function(t){
-      if(t&&t.length>6000&&t.indexOf('html2fa:vault')>=0) SRC_LIVE=t;
-    })['catch'](function(){});
-  }catch(e){}
-})();
-/* 原始文件优先（保留源码里的实体写法），其次加载时的 DOM 快照，最后现取 DOM */
+/* Use only the captured startup source; exporting never performs a network request. */
 function baseSource(){
-  return SRC_LIVE||(SRC_SNAPSHOT&&SRC_SNAPSHOT.length>6000?SRC_SNAPSHOT:domSource());
+  return SRC_SNAPSHOT&&SRC_SNAPSHOT.length>6000?SRC_SNAPSHOT:domSource();
 }
-function buildCopy(pw,iters,includeSettings,label,hint){
+async function buildCopy(pw,iters,includeSettings,label,hint){
   if(!state.tokens.length) throw new Error('还没有口令可以密封');
+  if(state.tokens.length>500) throw new Error('加密副本最多支持 500 条口令');
   if(!pw) throw new Error('密码不能为空');
-  var blob=vaultEncrypt(payloadText(includeSettings),pw,iters);
-  var chk=JSON.parse(vaultDecrypt(blob,pw));
+  var blob=await vaultEncrypt(payloadText(includeSettings),pw,iters);
+  var chk=JSON.parse(await vaultDecrypt(blob,pw));
   if(!chk.tokens||chk.tokens.length!==state.tokens.length) throw new Error('自检未通过，已中止');
   var src=baseSource();
   if(!src) throw new Error('取不到页面源码，请改用「只复制密文」');
@@ -1711,16 +1631,16 @@ function syncStatuses(){
   var n=state.tokens.length;
   $('#countChip').textContent=n+' 个口令';
   var chip=$('#storageChip');
-  chip.textContent=LOCKED?'副本 · 不落盘':(LS?'已存本机':'内存模式');
+  chip.textContent=LOCKED?'副本 · 不落盘':(state.settings.persist&&LS?'已存本机':(LS?'仅内存':'内存模式'));
   chip.className='chip '+((LOCKED||LS)?'ok':'warn');
   var lc=$('#lockChip'); if(lc){ lc.hidden=!LOCKED; if(LOCKED) lc.textContent='加密副本 · '+(UNLOCKED?'已解锁':'已锁定'); }
   var rl=$('#relock'); if(rl) rl.hidden=!LOCKED;
   var vt=$('#btnVault'); if(vt&&!LOCKED) vt.textContent='导出加密副本';
   $('#setData').textContent=LOCKED
     ?'这是加密副本：明文只存在于本页内存，任何编辑都不会写入本机存储。要长期留存，请用「导出加密副本」重新密封一个新文件。'
-    :(LS
-      ?'口令存在这个浏览器的 localStorage（键名 '+SCHEMA+'）。换设备请用导出文件迁移；种子等同密码，别随手转发。'
-      :'当前环境不允许写 localStorage，本次编辑只活在内存里，刷新即丢——请务必导出 JSON 备份。');
+    :(state.settings.persist&&LS
+      ?'口令以明文保存在这个浏览器的 localStorage（键名 '+SCHEMA+'）。关闭保存会删除本应用的本地数据；种子等同密码。'
+      :'保存关闭：口令仅在当前标签页内存中，刷新或关闭即丢失。旧版保存的数据在关闭保存时会从应用存储键中移除。');
   $$('.mode').forEach(function(b){
     b.setAttribute('aria-selected',String(b.getAttribute('data-mode')===state.settings.mode));
   });
@@ -1952,6 +1872,7 @@ function syncSettingsForm(){
   $('#setMask').setAttribute('aria-checked',String(!!s.mask));
   $('#setCopy').setAttribute('aria-checked',String(!!s.clickCopy));
   $('#setToast').setAttribute('aria-checked',String(!!s.copyToast));
+  $('#setPersist').setAttribute('aria-checked',String(!!s.persist));
   $('#setNotice').setAttribute('aria-checked',String(!s.noticeOff));
   var lt=$('#lockModeTag'); if(lt) lt.textContent=LOCKED?'副本 · 只读内存':'普通模式';
   $$('.swatch').forEach(function(b){
@@ -2130,18 +2051,34 @@ $('#btnWipe').addEventListener('click',function(){
   }
 });
 $('#btnDemo').addEventListener('click',function(){
-  state.tokens=demoTokens();commit();toast('已载入示例');closePanels();
+  try{ state.tokens=demoTokens();commit();toast('已载入示例');closePanels(); }
+  catch(e){ toast(e.message||'安全随机数不可用','warn'); }
 });
 $('#btnRandE').addEventListener('click',function(){
-  var t=normToken({secret:freshSecret(20),name:'随机演示口令',sub:'html2fa.local · 仅内存/本机',
-    digits:state.settings.digits||6,period:state.settings.period||30,algo:state.settings.algo||'SHA1',
-    note:'种子由本机随机生成，用来体验界面，可随时删除。'});
-  state.tokens.push(t);commit();toast('已加入一条随机口令');
+  try{
+    var t=normToken({secret:freshSecret(20),name:'随机演示口令',sub:'html2fa.local · 仅内存/本机',
+      digits:state.settings.digits||6,period:state.settings.period||30,algo:state.settings.algo||'SHA1',
+      note:'种子由本机随机生成，用来体验界面，可随时删除。'});
+    state.tokens.push(t);commit();toast('已加入一条随机口令');
+  }catch(e){ toast(e.message||'安全随机数不可用','warn'); }
 });
 $('#setNotice').addEventListener('click',function(){
   state.settings.noticeOff=!state.settings.noticeOff;
   $('#notice').hidden=!!state.settings.noticeOff;
   syncSettingsForm();saveAll();
+});
+$('#setPersist').addEventListener('click',function(){
+  var enable=this.getAttribute('aria-checked')!=='true';
+  if(enable&&!LS){ toast('当前浏览器不允许使用 localStorage','warn'); return; }
+  state.settings.persist=enable;
+  if(!enable&&LS){
+    LS.removeItem(SCHEMA);
+    LS.removeItem(SCHEMA_OLD);
+  }else if(enable){
+    persist();
+  }
+  syncSettingsForm();syncStatuses();
+  toast(enable?'已启用本机明文保存':'已关闭本机保存并删除本应用存储的数据',enable?'ok':'warn');
 });
 $('#btnAboutS').addEventListener('click',function(){ openPanel('about'); });
 $('#btnVaultS').addEventListener('click',function(){ openVault(); });
@@ -2192,9 +2129,9 @@ function unlockTry(){
   if(!pw){ $('#lockErr').textContent='先输入密码'; el.focus(); return; }
   $('#lockErr').textContent=''; $('#lockBar').classList.add('on');
   btn.disabled=true; btn.textContent='派生密钥中…';
-  setTimeout(function(){
+  setTimeout(async function(){
     try{
-      var obj=JSON.parse(vaultDecrypt(EMBEDDED,pw));
+      var obj=JSON.parse(await vaultDecrypt(EMBEDDED,pw));
       applyVaultPayload(obj);
       UNLOCKED=true;
       $('#lockBar').classList.remove('on'); btn.disabled=false; btn.textContent='解锁口令';
@@ -2252,10 +2189,17 @@ function openVault(){
   $('#vMeterTxt').textContent='强度：等待输入';
   $('#vIters').textContent='校准中…';
   $('#vDownload').textContent=LOCKED?'重新密封并下载':'生成并下载副本';
+  $('#vDownload').disabled=true;$('#vCopy').disabled=true;
   openPanel('vault');
-  setTimeout(function(){
-    try{ VITERS=calibrateIters(650); }catch(e){ VITERS=60000; }
-    $('#vIters').textContent=String(VITERS)+' 次 · 约 0.6 秒';
+  setTimeout(async function(){
+    try{
+      VITERS=await calibrateIters(650);
+      $('#vIters').textContent=String(VITERS)+' 次 · 约 0.6 秒';
+      $('#vDownload').disabled=false;$('#vCopy').disabled=false;
+    }catch(e){
+      VITERS=0;
+      $('#vIters').textContent=e.message||'安全加密不可用';
+    }
     var f=$('#vPw1'); if(f) f.focus();
   },40);
 }
@@ -2273,9 +2217,9 @@ $('#vDownload').addEventListener('click',function(){
   var self=this,bad=vValidate($('#vPw1').value,$('#vPw2').value);
   if(bad){ $('#vErr').textContent=bad; return; }
   $('#vErr').textContent='正在派生密钥并自检…'; self.disabled=true;
-  setTimeout(function(){
+  setTimeout(async function(){
     try{
-      var out=buildCopy($('#vPw1').value,VITERS||60000,
+      var out=await buildCopy($('#vPw1').value,VITERS,
                   $('#vSet').getAttribute('aria-checked')==='true',
                   $('#vName').value.trim(),$('#vHint').value.trim());
       var nm=($('#vName').value||'').trim().replace(/[^\w.\-]/g,'')||'html2fa-secure';
@@ -2292,20 +2236,21 @@ $('#vDownload').addEventListener('click',function(){
 $('#vCopy').addEventListener('click',function(){
   var bad=vValidate($('#vPw1').value,$('#vPw2').value);
   if(bad){ $('#vErr').textContent=bad; return; }
-  try{
-    var out=buildCopy($('#vPw1').value,VITERS||60000,$('#vSet').getAttribute('aria-checked')==='true',
-                      $('#vName').value.trim(),$('#vHint').value.trim());
-    $('#vErr').textContent='';
-    copyText(out.blob,'密文');
-  }catch(e){ $('#vErr').textContent='生成失败：'+(e.message||e); }
+  var self=this; self.disabled=true;
+  buildCopy($('#vPw1').value,VITERS,$('#vSet').getAttribute('aria-checked')==='true',
+                      $('#vName').value.trim(),$('#vHint').value.trim())
+  .then(function(out){ $('#vErr').textContent=''; copyText(out.blob,'密文'); })
+  .catch(function(e){ $('#vErr').textContent='生成失败：'+(e.message||e); })
+  .then(function(){ self.disabled=false; });
 });
 $('#vgo').addEventListener('click',function(){
   var t=$('#vin').value.trim(),pw=$('#vpw').value,self=this;
   if(!t){ $('#verr').textContent='先粘贴密文。'; return; }
   $('#verr').textContent='解密中…'; self.disabled=true;
-  setTimeout(function(){
+  setTimeout(async function(){
     try{
-      var obj=JSON.parse(vaultDecrypt(t,pw));
+      var obj=JSON.parse(await vaultDecrypt(t,pw));
+      if(!obj||!Array.isArray(obj.tokens)||obj.tokens.length>500) throw new Error('加密数据格式异常，或口令数量超过 500 条');
       if(obj.settings) state.settings=Object.assign({},DEFAULTS,obj.settings,state.settings);
       var made=addTokens((obj.tokens||[]).map(normToken),false);
       $('#verr').textContent=''; $('#vin').value=''; $('#vpw').value='';
